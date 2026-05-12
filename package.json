@@ -1,0 +1,12 @@
+{
+  "name": "payment-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Payment system - Clean Architecture with TypeScript",
+  "scripts": {
+    "prepare": "husky backend/.husky"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}
